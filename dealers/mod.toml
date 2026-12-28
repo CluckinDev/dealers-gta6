@@ -1,0 +1,8 @@
+name = "Dealers"
+version = "1.0.6"
+author = "Daimnik"
+description = "Buy from gang members on the street, one product per gang."
+library = "libdealers.so"
+requires = ["vise"]
+enabled = true
+abi = "1.0"
