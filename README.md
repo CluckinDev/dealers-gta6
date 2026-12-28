@@ -49,6 +49,10 @@ Settings are at the top of the scripts. The names and comments in the code are i
 
 `./build.sh` compiles the small native module with any C compiler and puts the archives in `dist/`.
 
+## Make it yours
+
+Fork it, take it apart, fix what bothers you, or use it as the starting point for your own mod. You do not need to ask. The licence only asks that you keep the credits and share your version's source under the same terms.
+
 ## Credits
 
 - [ViceHook](https://github.com/0x000NULL/vicehook) (MIT): how to call the game's transaction
@@ -56,7 +60,7 @@ Settings are at the top of the scripts. The names and comments in the code are i
 - PengVIn (GPL-3.0): `pengvin_mod.h`, the mod interface
 - [VISE](https://github.com/letilav0/VISE) by letilav0 (MIT): the script engine this mod runs on
 
-Made with the help of Claude.
+Vibe-coded with Claude, tested in the game by hand.
 
 ## Licence
 

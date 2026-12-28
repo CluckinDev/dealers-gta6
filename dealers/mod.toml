@@ -1,6 +1,6 @@
 name = "Dealers"
 version = "1.0.6"
-author = "Daimnik"
+author = "CluckinDev"
 description = "Buy from gang members on the street, one product per gang."
 library = "libdealers.so"
 requires = ["vise"]
